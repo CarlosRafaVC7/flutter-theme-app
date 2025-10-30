@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 
-/// ConfigPage simple con tema local
 class ConfigPage extends StatelessWidget {
   const ConfigPage({super.key});
 
@@ -8,7 +7,6 @@ class ConfigPage extends StatelessWidget {
   Widget build(BuildContext context) {
     final baseTheme = Theme.of(context);
     
-    // Tema local personalizado usando copyWith
     final localTheme = baseTheme.copyWith(
       appBarTheme: baseTheme.appBarTheme.copyWith(
         backgroundColor: Colors.orange,

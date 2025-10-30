@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../providers/theme_provider.dart';
 
-/// HomePage simple con switch para cambiar tema
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
 

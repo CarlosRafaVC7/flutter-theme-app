@@ -1,17 +1,13 @@
 import 'package:flutter/material.dart';
 
-/// Colores básicos para la aplicación
 class AppColors {
-  // Tema claro
   static const Color lightPrimary = Colors.blue;
   static const Color lightSecondary = Colors.orange;
   
-  // Tema oscuro
   static const Color darkPrimary = Colors.lightBlue;
   static const Color darkSecondary = Colors.deepOrange;
 }
 
-/// Extensión de tema básica
 @immutable
 class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
   final Color? customColor;

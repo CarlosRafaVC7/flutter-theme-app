@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../providers/theme_provider.dart';
 
-/// Pantalla de login simple
 class AuthScreen extends StatefulWidget {
   const AuthScreen({super.key});
 
@@ -33,7 +32,6 @@ class _AuthScreenState extends State<AuthScreen> {
       appBar: AppBar(
         title: const Text('Login'),
         actions: [
-          // Botones para cambiar tema
           Consumer<ThemeProvider>(
             builder: (context, themeProvider, child) {
               return Row(

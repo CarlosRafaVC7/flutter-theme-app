@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'theme.dart';
 
-/// Temas básicos de la aplicación
 class AppTheme {
   
   static ThemeData get lightTheme {
